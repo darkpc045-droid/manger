@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#FF05060F</color>
+    <color name="bg2">#FF0A0C1A</color>
+    <color name="surf">#FF0E1224</color>
+    <color name="card">#FF151A32</color>
+    <color name="cyan">#FF00E5FF</color>
+    <color name="magenta">#FFFF2BD6</color>
+    <color name="violet">#FF8B5CFF</color>
+    <color name="lime">#FF39FF88</color>
+    <color name="amber">#FFFFB02E</color>
+    <color name="text">#FFEAF6FF</color>
+    <color name="dim">#FF7F8BB0</color>
+</resources>
